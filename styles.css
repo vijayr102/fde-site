@@ -160,3 +160,6 @@ h1, h2, h3, h4 { margin: 0; line-height: 1.1; }
   .case { break-inside: avoid; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.role .from { display: block; font-size: 16px; font-weight: 400; color: var(--sub); }
+.role .to { display: block; }
+@media (max-width: 960px) { .role .from { font-size: 15px; } .role .to { font-size: 19px; } }
