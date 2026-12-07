@@ -27,6 +27,7 @@
         <ul class="toc">
           <li><a href="#how">How I work</a></li>
           <li><a href="#cases">Case studies</a></li>
+          <li><a href="#ai">How I test AI</a></li>
           <li><a href="#exp">Experience</a></li>
           <li><a href="#roles">Roles I am targeting</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -43,7 +44,6 @@
         <li><h3>I look for the problem in my own work</h3><p>Our team spent a lot of back and forth generating test code, so I built a workflow to remove it, with little product owner input.</p></li>
         <li><h3>I settle direction with the architect</h3><p>At EY I worked through the Selenium to Playwright move and other design decisions with the test architect.</p></li>
         <li><h3>I keep late issues small</h3><p>If an issue can be isolated, hotfix and retest only the related flow. If not, and the deadline still applies, conditional sign-off with the risk on the delivery team and the fix delivered later.</p></li>
-        <li><h3>I find what a model can really do</h3><p>At a hackathon I ran Qwen 3.6 9B with llama.cpp on an integrated Intel GPU and tested chat, MCP tool calls and VS Code Copilot against it.</p></li>
       </ul>
     </section>
 
@@ -88,6 +88,35 @@
           <div class="res"><h4>Result</h4><p>Hotfix delivered. Met the regulatory deadline.</p></div>
         </div>
       </article>
+    </section>
+
+    <section id="ai" class="sec" aria-labelledby="ai-h">
+      <h2 id="ai-h">How I test AI</h2>
+      <div class="ai">
+        <div>
+          <h3>What I check</h3>
+          <ul class="checks">
+            <li><p class="ck-h">LLM output <span class="st">Global investment bank</span></p><p>Hallucination, prompt robustness and schema compliance.</p></li>
+            <li><p class="ck-h">RAG pipelines <span class="st">Global investment bank</span></p><p>Retrieval accuracy, context relevance and grounding.</p></li>
+            <li><p class="ck-h">An AI code reviewer agent <span class="st">Design only, not built</span></p><p>An 8-step design with an eval set for recall, precision, retrieval hit rate and calibration. Published on LinkedIn.</p></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Field notes: a 9B model on an integrated GPU</h3>
+          <p class="fn-sub">Hackathon, October. Qwen 3.6 9B with llama.cpp on a single-channel integrated Intel GPU. The goal was to find what it can really do.</p>
+          <div class="scroll">
+            <table class="fn">
+              <thead><tr><th scope="col">What I tested</th><th scope="col">What I found</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Chat with context compaction</th><td>Works for a limited time</td></tr>
+                <tr><th scope="row">MCP tool calls</th><td>Works with 5 or 6 tools and small responses</td></tr>
+                <tr><th scope="row">VS Code Copilot</th><td>Too slow, because of its large system prompt</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="fn-note">No figure.</p>
+        </div>
+      </div>
     </section>
 
     <section id="exp" class="sec" aria-labelledby="exp-h">
